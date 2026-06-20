@@ -4,7 +4,7 @@ export default function ScrollProgress() {
   const { scrollYProgress } = useScroll()
   const scaleX = useSpring(scrollYProgress, {
     stiffness: 100,
-    damping: 30,
+    damping: 40,
     restDelta: 0.001,
   })
 
